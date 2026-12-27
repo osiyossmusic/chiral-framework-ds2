@@ -1,0 +1,58 @@
+name: Problem
+description: Something in Chiral does not work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everything you write or attach here is public: read the files before you send them. With `DevMode = on`, the log also notes the buttons you press. If the problem is in a mod made with Chiral, ask its author first.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Report.txt
+      description: Paste the text of Chiral\Report.txt.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Chiral.log
+      description: Drag Chiral\Chiral.log here. If you have opened the game again since then, use Chiral\Chiral-previous.log.
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game version and store
+      placeholder: 1.10.89.0, Steam
+    validations:
+      required: true
+  - type: dropdown
+    id: pad
+    attributes:
+      label: Controls
+      multiple: true
+      options:
+        - Keyboard and mouse
+        - DualSense
+        - DualShock 4
+        - Xbox
+        - Other or emulated
+  - type: dropdown
+    id: without
+    attributes:
+      label: Does it also happen with only Chiral installed, without other mods?
+      options:
+        - I have not tried
+        - "Yes"
+        - "No"
+    validations:
+      required: true

@@ -1,0 +1,20 @@
+# Build output
+src/libs/
+*.asi
+*.dll
+*.obj
+*.exp
+*.lib
+*.pdb
+*.ilk
+
+# Packages, logs and captures: they do not belong here
+*.zip
+*.log
+*.dmp
+
+# Editors and system
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini

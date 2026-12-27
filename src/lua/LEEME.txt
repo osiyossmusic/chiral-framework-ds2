@@ -1,0 +1,7 @@
+Lua 5.4.8, de https://www.lua.org/ftp/lua-5.4.8.tar.gz
+sha256 4f18ddae154e793e46eeab727c59ef1c0c0c2b744e7b94219710d76f530629ae (igual que el que publica lua.org). Licencia MIT: LICENSE.txt.
+- Quitados: lua.c, luac.c, liolib.c, loslib.c, loadlib.c, linit.c (y ldblib.c no se compila): los mods no tienen archivos, programas ni depuracion.
+- Unico cambio: lstrlib.c, cuatro lineas marcadas con "Chiral": los pasos de un patron cuentan para el limite de instrucciones del mod.
+- Se compila como C++ (/TP /EHsc): sus errores son excepciones, no longjmp.
+
+luaconf.h: LUAI_MAXSTACK baja de 1000000 a 200000 (marcado "Chiral").
