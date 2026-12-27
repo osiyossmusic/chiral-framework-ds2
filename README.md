@@ -9,7 +9,7 @@ A framework for **Death Stranding 2: On the Beach** (PC) mods written in C++ or 
 
 ## Players
 
-You need the ready-made download, not this source code: it will be on Nexus Mods, and the link will be here.
+You need the ready-made download, not this source code: [Chiral Framework on Nexus Mods](https://www.nexusmods.com/deathstranding2onthebeach/mods/132).
 
 To install it, close the game and copy `Chiral.asi` and the `Chiral` folder next to `DS2.exe`. You also need an ASI loader; the download includes the [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader). If you already have one, keep yours. No game file is modified.
 
@@ -23,7 +23,7 @@ chiral.bind("hello", "pad L1+DpadUp, key LeftCtrl+L", function()
 end)
 ```
 
-Start with [your first mod in ten minutes](docs/guide.md#your-first-mod-in-ten-minutes). C++ mods only need [`src/chiral.h`](src/chiral.h), where every function is explained. The guide speaks of the SDK, a separate download that will also be on Nexus Mods; there, that header is in `include`.
+Start with [your first mod in ten minutes](docs/guide.md#your-first-mod-in-ten-minutes). C++ mods only need [`src/chiral.h`](src/chiral.h), where every function is explained. The guide speaks of the SDK, a separate download in the [releases](https://github.com/osiyossmusic/chiral-framework-ds2/releases); there, that header is in `include`.
 
 New functions are only added at the end of the API: a mod built for 1.0 keeps working with later versions of Chiral. What the guide marks as experimental may change.
 
